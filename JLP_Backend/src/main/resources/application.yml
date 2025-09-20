@@ -1,0 +1,101 @@
+server:
+  port: ${SERVER_PORT:4080}
+  servlet:
+    context-path: /tokoro-api-application/v1
+app:
+  oauth2:
+    redirect-uri: ${OAUTH2_REDIRECT_URI:http://localhost:4080/tokoro-api-application/v1/login/oauth2/code/{registrationId}}
+  cookie-domain: ${COOKIE_DOMAIN:localhost}
+  redirect-uri:
+    success: ${REDIRECT_SUCCESS_URI:http://localhost:5173?success=true}
+    failure: ${REDIRECT_FAILURE_URI:http://localhost:5173/login?error=}
+spring:
+  application:
+    name: ${SPRING_APPLICATION_NAME:JLP_Backend}
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: ${GOOGLE_CLIENT_ID}
+            client-secret: ${GOOGLE_CLIENT_SECRET}
+          facebook:
+            client-id: ${FACEBOOK_CLIENT_ID}
+            client-secret: ${FACEBOOK_CLIENT_SECRET}
+            scope:
+              - email
+              - public_profile
+  mail:
+    host: ${MAIL_HOST}
+    port: ${MAIL_PORT}
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  datasource:
+        url: ${DB_URL:jdbc:mysql://localhost:3306/tokoro_db?serverTimezone=UTC&useSSL=false&allowPublicKeyRetrieval=true}
+        username: ${DB_USERNAME:root}
+        password: ${DB_PASSWORD:123456}
+#    url: jdbc:mysql://localhost:3306/tokoro_db?serverTimezone=UTC&useSSL=false&allowPublicKeyRetrieval=true
+#    username: root
+#    password: 123456
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        hikari:
+          maximum-pool-size: 10
+          connection-timeout: 20000
+          idle-timeout: 30000
+          max-lifetime: 1800000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+  data:
+    redis:
+      host: ${REDIS_HOST}
+      port: ${REDIS_PORT}
+      password: ${REDIS_PASSWORD}
+      ssl:
+        enabled: false
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 100MB
+      max-request-size: 200MB
+      file-size-threshold: 2KB
+jwt:
+  secret-key: ${JWT_SECRET}
+  access-token-expiration: 1800 # 30 minutes
+  refresh-token-expiration: 604800 # 7 days
+cors:
+  allowed-origins:
+    - ${CORS_ORIGIN_1:http://localhost:5173}
+    - ${CORS_ORIGIN_2:http://localhost:4080}
+    - ${CORS_ORIGIN_3:https://tokoro-api.site}
+    - ${CORS_ORIGIN_4:https://tokoro.io.vn}
+cloudinary2:
+  cloud-name2: ${CLOUDINARY2_NAME}
+  api-key2: ${CLOUDINARY2_API_KEY}
+  api-secret2: ${CLOUDINARY2_API_SECRET}
+logging:
+  level:
+    org.springframework.web.filter.CommonsRequestLoggingFilter: DEBUG
+payos:
+  client-id: ${PAYOS_CLIENT_ID}
+  api-key: ${PAYOS_API_KEY}
+  checksum-key: ${PAYOS_CHECKSUM_KEY}
+  cancel-url: ${PAYOS_CANCEL_URL:http://localhost:5173/bill-payments}
+  return-url: ${PAYOS_RETURN_URL:http://localhost:5173/bill-payments}
+api:
+  katakana:
+    url: ${KATAKANA_API_URL:https://api.romaji2kana.com/v1/to/katakana}
+cloudinary:
+  cloud-name: ${CLOUDINARY_NAME}
+  api-key: ${CLOUDINARY_API_KEY}
+  api-secret: ${CLOUDINARY_API_SECRET}

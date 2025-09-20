@@ -1,0 +1,83 @@
+name: CI/CD Frontend React Vite to DigitalOcean
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '20.x'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Create .env.production file
+        run: |
+          echo "VITE_API_BASE_URL=${{ secrets.VITE_API_BASE_URL }}" >> .env.production
+          echo "VITE_ZEGO_APP_ID=${{ secrets.VITE_ZEGO_APP_ID }}" >> .env.production
+          echo "VITE_ZEGO_SERVER_SECRET=${{ secrets.VITE_ZEGO_SERVER_SECRET }}" >> .env.production
+          echo "VITE_DOMAIN_TRANS=${{ secrets.VITE_DOMAIN_TRANS }}" >> .env.production
+
+      - name: Build React Vite App
+        run: npm run build -- --mode production
+
+      - name: Upload Build Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: react-vite-app-dist
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Build Artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: react-vite-app-dist
+          path: dist
+
+      - name: List files for debugging
+        run: |
+          echo "--- List files in current directory ---"
+          ls -la .
+          echo "--- List files in dist directory (if it exists) ---"
+          ls -la dist/
+
+      - name: Prepare SSH Key
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/id_rsa
+          chmod 600 ~/.ssh/id_rsa
+
+      - name: Deploy to DigitalOcean via SCP & SSH
+        env:
+          SERVER_IP: ${{ secrets.SERVER_IP }}
+          SERVER_USERNAME: ${{ secrets.SERVER_USERNAME }}
+        run: |
+          echo "Creating remote directory if not exists..."
+          ssh -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa $SERVER_USERNAME@$SERVER_IP "sudo mkdir -p /var/www/tokoro.io.vn/html && sudo rm -rf /var/www/tokoro.io.vn/html/*"
+          
+          echo "Copying files to server via SCP..."
+          scp -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa -r dist/* $SERVER_USERNAME@$SERVER_IP:/var/www/tokoro.io.vn/html/
+
+          echo "Setting correct permissions..."
+          ssh -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa $SERVER_USERNAME@$SERVER_IP "sudo chown -R www-data:www-data /var/www/tokoro.io.vn/html && sudo chmod -R 755 /var/www/tokoro.io.vn/html"
+
+      - name: Verify deployment on server
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.SERVER_IP }}
+          username: ${{ secrets.SERVER_USERNAME }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: 22
+          script: |
+            echo "Listing files in deployment directory..."
+            ls -la /var/www/tokoro.io.vn/html

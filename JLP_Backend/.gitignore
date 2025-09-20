@@ -1,0 +1,19 @@
+# MVN
+.mvn
+.idea
+target
+#src/main/resources/application.yml
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+i
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Uploaded files
+uploads/

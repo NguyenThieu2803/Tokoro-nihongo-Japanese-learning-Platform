@@ -1,0 +1,137 @@
+{
+  "sidebar": {
+    "lookup": "Lookup",
+    "translate": "Translate",
+    "community": "Community",
+    "jlpt": "JLPT",
+    "my_words": "My Words",
+    "reading": "Reading",
+    "mock_exam": "Mock Exam",
+    "specialized": "Specialized",
+    "japanese_names": "Japanese Names",
+    "introduction": "Introduction",
+    "settings": "Settings"
+  },
+  "header": {
+    "home": "Home",
+    "features": "Features",
+    "marketplace": "Marketplace",
+    "company": "Company",
+    "login": "Log in",
+    "signup": "Sign up",
+    "language": "Language"
+  },
+  "register": {
+    "welcome": "Welcome to C2SE.14-Tokoro Nihongo",
+    "teacher": "Teacher",
+    "google": "Google",
+    "facebook": "Facebook",
+    "or": "or",
+    "and": "and",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm new password",
+    "terms": "By signing up, you agree to our",
+    "termsOfService": "terms of service",
+    "privacyPolicy": "privacy policy",
+    "registerButton": "Register",
+    "invalidEmail": "Invalid email",
+    "invalidPassword": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match",
+    "fillAllFields": "Please fill in all fields",
+    "acceptPrivacyPolicy": "Please accept the privacy policy",
+    "registerSuccess": "Registration successful",
+    "registerFail": "Registration failed"
+  },
+  "login": {
+    "welcome": "Welcome to C2SE.14-Tokoro Nihongo",
+    "teacher": "Teacher",
+    "google": "Google",
+    "facebook": "Facebook",
+    "or": "or",
+    "and": "and",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Log in",
+    "noAccount": "Don't have an account?",
+    "register": "Register",
+    "loading": "Loading data...",
+    "error": "An error occurred: {{error}}",
+    "loginSuccess": "Login successful",
+    "loginFail": "Login failed. Please try again!",
+    "loginError": "An error occurred during login!",
+    "invalidCredentials": "Incorrect email or password",
+    "passwordMinLength": "Password must be at least 6 characters",
+    "emailInvalid": "Invalid email",
+    "emailRequired": "Email is required",
+    "oauthCancel": "Login canceled successfully"
+  },
+  "logout": {
+    "logoutSuccess": "Logout successful",
+    "logoutFail": "Logout failed"
+  },
+  "nameConvertion": {
+    "placeholder": "Enter name...",
+    "convertButton": "Convert"
+  },
+  "tableConvert": {
+    "result": "Result",
+    "name": "Name",
+    "katakana": "Katakana",
+    "pronunciation": "Pronunciation",
+    "noData": "No data",
+    "pronounce": "Pronounce: {{katakana}}"
+  },
+  "footer": {
+    "about": "C2SE.14-Tokoro Nihongo",
+    "solutions": "Solutions",
+    "support": "Support",
+    "company": "Company",
+    "legal": "Legal",
+    "links": {
+      "marketing": "Marketing",
+      "analytics": "Analytics",
+      "automation": "Automation",
+      "commerce": "Commerce",
+      "insights": "Insights",
+      "submitTicket": "Submit ticket",
+      "documentation": "Documentation",
+      "guides": "Guides",
+      "about": "About",
+      "blog": "Blog",
+      "jobs": "Jobs",
+      "press": "Press",
+      "termsOfService": "Terms of service",
+      "privacyPolicy": "Privacy policy",
+      "license": "License"
+    },
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "X (Twitter)",
+      "github": "GitHub",
+      "youtube": "YouTube"
+    },
+    "copyright": "© 2024 Your Company, Inc. All rights reserved."
+  },
+  "translation": {
+    "error": "An error occurred during translation!",
+    "inputPlaceholder": "Enter text...",
+    "loading": "Translating...",
+    "outputPlaceholder": "Translation will appear here...",
+    "translateButton": "Translate",
+    "history": "History",
+    "saved": "Saved"
+  },
+  "languages": {
+    "japanese": "Japanese",
+    "english": "English",
+    "vietnamese": "Vietnamese"
+  },
+  "onlineRoom": {
+    "message": "Oops! It seems you accessed the wrong way.",
+    "button": "Back to Home",
+    "warning": "An error occurred"
+  }
+}

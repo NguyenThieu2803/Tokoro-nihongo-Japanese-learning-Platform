@@ -1,0 +1,136 @@
+{
+  "sidebar": {
+    "lookup": "Tra cứu",
+    "translate": "Dịch",
+    "community": "Cộng đồng",
+    "jlpt": "JLPT",
+    "my_words": "Từ của tôi",
+    "reading": "Đọc hiểu",
+    "mock_exam": "Thi thử",
+    "specialized": "Chuyên ngành",
+    "japanese_names": "Tên tiếng Nhật",
+    "introduction": "Giới thiệu",
+    "settings": "Cài đặt"
+  },
+  "header": {
+    "home": "Trang chủ",
+    "features": "Tính năng",
+    "marketplace": "Chợ",
+    "company": "Công ty",
+    "login": "Đăng nhập",
+    "signup": "Đăng ký",
+    "language": "Ngôn ngữ"
+  },
+  "register": {
+    "welcome": "Chào mừng đến với C2SE.14-Tokoro Nihongo",
+    "teacher": "Giáo viên",
+    "google": "Google",
+    "facebook": "Facebook",
+    "or": "hoặc",
+    "and": "và",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "confirmPassword": "Nhập lại mật khẩu mới",
+    "terms": "Bằng cách đăng ký, bạn đồng ý với",
+    "termsOfService": "điều khoản dịch vụ",
+    "privacyPolicy": "chính sách bảo mật",
+    "registerButton": "Đăng ký",
+    "invalidEmail": "Email không hợp lệ",
+    "invalidPassword": "Mật khẩu phải có ít nhất 6 kí tự",
+    "passwordMismatch": "Mật khẩu không khớp",
+    "fillAllFields": "Vui lòng điền đầy đủ thông tin",
+    "acceptPrivacyPolicy": "Vui lòng đồng ý với chính sách bảo mật",
+    "registerSuccess": "Đăng ký thành công",
+    "registerFail": "Đăng ký thất bại"
+  },
+  "login": {
+    "welcome": "Chào mừng đến với C2SE.14-Tokoro Nihongo",
+    "teacher": "Giáo viên",
+    "google": "Google",
+    "facebook": "Facebook",
+    "or": "hoặc",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "forgotPassword": "Quên mật khẩu?",
+    "loginButton": "Đăng nhập",
+    "noAccount": "Bạn chưa có tài khoản?",
+    "register": "Đăng ký",
+    "loading": "Đang tải dữ liệu...",
+    "error": "Có lỗi xảy ra: {{error}}",
+    "loginSuccess": "Đăng nhập thành công",
+    "loginFail": "Đăng nhập thất bại. Vui lòng thử lại!",
+    "loginError": "Đã xảy ra lỗi khi đăng nhập!",
+    "invalidCredentials": "Email hoặc mật khẩu không chính xác",
+    "passwordMinLength": "Mật khẩu phải có ít nhất 6 ký tự",
+    "emailInvalid": "Email không hợp lệ",
+    "emailRequired": "Email là bắt buộc",
+    "oauthCancel": "Đã hủy đăng nhập"
+  },
+  "logout": {
+    "logoutSuccess": "Đăng xuất thành công",
+    "logoutFail": "Đăng xuất thất bại"
+  },
+  "nameConvertion": {
+    "placeholder": "Nhập tên...",
+    "convertButton": "Chuyển đổi 🔄"
+  },
+  "tableConvert": {
+    "result": "Kết quả",
+    "name": "Tên",
+    "katakana": "Katakana",
+    "pronunciation": "Cách đọc",
+    "noData": "Chưa có dữ liệu",
+    "pronounce": "Phát âm: {{katakana}}"
+  },
+  "footer": {
+    "about": "C2SE.14-Tokoro Nihongo",
+    "solutions": "Giải pháp",
+    "support": "Hỗ trợ",
+    "company": "Công ty",
+    "legal": "Pháp lý",
+    "links": {
+      "marketing": "Tiếp thị",
+      "analytics": "Phân tích",
+      "automation": "Tự động hóa",
+      "commerce": "Thương mại",
+      "insights": "Thông tin chi tiết",
+      "submitTicket": "Gửi yêu cầu",
+      "documentation": "Tài liệu",
+      "guides": "Hướng dẫn",
+      "about": "Giới thiệu",
+      "blog": "Blog",
+      "jobs": "Việc làm",
+      "press": "Báo chí",
+      "termsOfService": "Điều khoản dịch vụ",
+      "privacyPolicy": "Chính sách bảo mật",
+      "license": "Giấy phép"
+    },
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "X (Twitter)",
+      "github": "GitHub",
+      "youtube": "YouTube"
+    },
+    "copyright": "© 2024 Công ty của bạn, Inc. Bảo lưu mọi quyền."
+  },
+  "translation": {
+    "error": "Có lỗi xảy ra khi dịch!",
+    "inputPlaceholder": "Nhập văn bản...",
+    "loading": "Đang dịch...",
+    "outputPlaceholder": "Bản dịch sẽ xuất hiện ở đây...",
+    "translateButton": "Dịch",
+    "history": "Lịch sử",
+    "saved": "Đã lưu"
+  },
+  "languages": {
+    "japanese": "Tiếng Nhật",
+    "english": "Tiếng Anh",
+    "vietnamese": "Tiếng Việt"
+  },
+  "onlineRoom": {
+    "message": "Oops! Có vẻ bạn đã truy cập sai cách.",
+    "button": "Quay lại Trang Chủ",
+    "warning": "Đã xảy ra lỗi"
+  }
+}

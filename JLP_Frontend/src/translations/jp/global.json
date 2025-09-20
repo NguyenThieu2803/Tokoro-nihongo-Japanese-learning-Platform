@@ -1,0 +1,136 @@
+{
+  "sidebar": {
+    "lookup": "検索",
+    "translate": "翻訳",
+    "community": "コミュニティ",
+    "jlpt": "JLPT",
+    "my_words": "私の単語",
+    "reading": "読解",
+    "mock_exam": "模擬試験",
+    "specialized": "専門",
+    "japanese_names": "日本の名前",
+    "introduction": "紹介",
+    "settings": "設定"
+  },
+  "header": {
+    "home": "ホーム",
+    "features": "特徴",
+    "marketplace": "マーケットプレイス",
+    "company": "会社",
+    "login": "ログイン",
+    "signup": "サインアップ"
+  },
+  "register": {
+    "welcome": "いらっしゃいませ C2SE.14-Tokoro Nihongo",
+    "teacher": "教師",
+    "google": "Google",
+    "facebook": "Facebook",
+    "or": "または",
+    "and": "および",
+    "email": "メール",
+    "password": "パスワード",
+    "confirmPassword": "新しいパスワードを確認",
+    "terms": "サインアップすることで、",
+    "termsOfService": "利用規約",
+    "privacyPolicy": "プライバシーポリシー",
+    "registerButton": "登録",
+    "invalidEmail": "無効なメールアドレス",
+    "invalidPassword": "パスワードは6文字以上である必要があります",
+    "passwordMismatch": "パスワードが一致しません",
+    "fillAllFields": "すべてのフィールドに入力してください",
+    "acceptPrivacyPolicy": "プライバシーポリシーに同意してください",
+    "registerSuccess": "登録に成功しました",
+    "registerFail": "登録に失敗しました"
+  },
+  "login": {
+    "welcome": "いらっしゃいませ C2SE.14-Tokoro Nihongo",
+    "teacher": "教師",
+    "google": "Google",
+    "facebook": "Facebook",
+    "or": "または",
+    "and": "および",
+    "email": "メール",
+    "password": "パスワード",
+    "forgotPassword": "パスワードをお忘れですか？",
+    "loginButton": "ログイン",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "register": "登録",
+    "loading": "データを読み込んでいます...",
+    "error": "エラーが発生しました：{{error}}",
+    "loginSuccess": "ログインに成功しました",
+    "loginFail": "ログインに失敗しました。もう一度お試しください！",
+    "loginError": "ログイン中にエラーが発生しました！",
+    "invalidCredentials": "メールアドレスまたはパスワードが正しくありません",
+    "passwordMinLength": "パスワードは6文字以上である必要があります",
+    "invalidEmail": "無効なメールアドレス",
+    "emailRequired": "メールアドレスは必須です",
+    "oauthCancel": "ログインがキャンセルされました"
+  },
+  "logout": {
+    "logoutSuccess": "ログアウトに成功しました",
+    "logoutFail": "ログアウトに失敗しました"
+  },
+  "nameConvertion": {
+    "placeholder": "名前を入力...",
+    "convertButton": "変換 🔄"
+  },
+  "tableConvert": {
+    "result": "結果",
+    "name": "名前",
+    "katakana": "カタカナ",
+    "pronunciation": "発音",
+    "noData": "データがありません",
+    "pronounce": "発音: {{katakana}}"
+  },
+  "footer": {
+    "about": "C2SE.14-Tokoro Nihongo",
+    "solutions": "ソリューション",
+    "support": "サポート",
+    "company": "会社",
+    "legal": "法的",
+    "links": {
+      "marketing": "マーケティング",
+      "analytics": "分析",
+      "automation": "自動化",
+      "commerce": "商取引",
+      "insights": "洞察",
+      "submitTicket": "チケットを提出する",
+      "documentation": "ドキュメント",
+      "guides": "ガイド",
+      "about": "約",
+      "blog": "ブログ",
+      "jobs": "仕事",
+      "press": "プレス",
+      "termsOfService": "利用規約",
+      "privacyPolicy": "プライバシーポリシー",
+      "license": "ライセンス"
+    },
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "X (Twitter)",
+      "github": "GitHub",
+      "youtube": "YouTube"
+    },
+    "copyright": "© 2024 あなたの会社, Inc. 全著作権所有."
+  },
+  "translation": {
+    "error": "翻訳中にエラーが発生しました！",
+    "inputPlaceholder": "テキストを入力...",
+    "loading": "翻訳中...",
+    "outputPlaceholder": "翻訳結果がここに表示されます...",
+    "translateButton": "翻訳",
+    "history": "履歴",
+    "saved": "保存済み"
+  },
+  "languages": {
+    "japanese": "日本語",
+    "english": "英語",
+    "vietnamese": "ベトナム語"
+  },
+  "onlineRoom": {
+    "message": "オンラインルーム",
+    "button": "オンラインルームに参加",
+    "warning": "エラーが発生しました"
+  }
+}
